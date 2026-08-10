@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+requests
+pydantic
+openai
+python-dotenv
+pillow
+opencv-python-headless
+numpy
+matplotlib
